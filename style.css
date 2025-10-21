@@ -1,0 +1,27 @@
+:root {
+  --primary-color: #000021;
+  --secondary-color: #ffffff;
+  --text-color: #000000;
+  --accent-color: #007bff;
+  --background-color: #f8f9fa;
+}
+
+/* Light theme (default) */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+/* Dark theme */
+.dark-theme {
+  --primary-color: #1a1a1a;
+  --secondary-color: #333333;
+  --text-color: #ffffff;
+  --accent-color: #007bff;
+  --background-color: #121212;
+}
+
+body.dark-theme {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
